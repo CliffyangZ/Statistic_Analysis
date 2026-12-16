@@ -1,0 +1,48 @@
+hourly       skip (exists)
+daily_uv     skip (exists)
+section      skip (exists)
+book         skip (exists)
+status       skip (exists)
+top_paths    skip (exists)
+sessions     skip (exists)
+vday 2026-10-01 rows=  260,157   6.8s
+vday 2026-10-02 rows=  158,623   6.6s
+vday 2026-10-03 rows=  213,795   6.3s
+vday 2026-10-04 rows=  259,452   6.8s
+vday 2026-10-05 rows=  163,633   6.7s
+vday 2026-10-06 rows=  127,227   6.3s
+vday 2026-10-07 rows=  142,303   6.5s
+vday 2026-10-08 rows=  123,327   5.9s
+vday 2026-10-09 rows=  136,314   6.5s
+vday 2026-10-10 rows=  178,762   7.0s
+vday 2026-10-11 rows=  151,192   6.2s
+vday 2026-10-12 rows=  173,741   6.9s
+vday 2026-10-13 rows=  248,095   7.9s
+vday 2026-10-14 rows=  198,748   7.2s
+vday 2026-10-15 rows=  244,200   7.1s
+vday 2026-10-16 rows=  249,842   6.4s
+vday 2026-10-17 rows=  290,076   6.1s
+vday 2026-10-18 rows=  252,197   7.3s
+vday 2026-10-19 rows=  322,332   6.9s
+vday 2026-10-20 rows=  433,281   6.7s
+vday 2026-10-21 rows=  304,996   6.4s
+vday 2026-10-22 rows=  381,012   7.1s
+vday 2026-10-23 rows=  364,686   6.7s
+vday 2026-10-24 rows=  255,809   6.7s
+vday 2026-10-25 rows=  260,271   6.7s
+vday 2026-10-26 rows=  278,143   8.0s
+vday 2026-10-27 rows=  304,649   7.0s
+vday 2026-10-28 rows=  307,527   7.0s
+vday 2026-10-29 rows=  291,638   6.8s
+vday 2026-10-30 rows=  292,864   6.8s
+vday 2026-10-31 rows=  273,505   6.9s
+vday 2026-11-01 rows=      509   7.2s
+bucket 0 visitors=529,347
+bucket 1 visitors=529,621
+bucket 2 visitors=530,153
+bucket 3 visitors=530,538
+bucket 4 visitors=530,458
+bucket 5 visitors=529,937
+bucket 6 visitors=529,410
+bucket 7 visitors=530,525
+visitor sample rows 424341
